@@ -1,0 +1,73 @@
+.reminders-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .reminder-input {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+  
+  .reminder-input input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+  }
+  
+  .reminder-input button {
+    padding: 10px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .reminder-input button:hover {
+    background-color: #357ab7;
+  }
+  
+  .reminders-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .reminder-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .reminder-item strong {
+    font-size: 16px;
+  }
+  
+  .alarm-icon {
+    color: #ff9900;
+    margin-right: 10px;
+    font-size: 20px;
+  }
+  
+  .delete-icon {
+    color: #ff4d4f;
+    cursor: pointer;
+    font-size: 18px;
+  }
+  
+  .delete-icon:hover {
+    color: #d9363e;
+  }
+  

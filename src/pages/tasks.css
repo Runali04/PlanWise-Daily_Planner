@@ -1,0 +1,219 @@
+/* 🌐 Container styling */
+.tasks-container {
+  padding: 40px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* 📝 Heading */
+.tasks-container h1 {
+  margin-bottom: 30px;
+}
+
+/* ➕ Add Task Form */
+.add-task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.add-task-form input[type="text"],
+.add-task-form input[type="date"],
+.add-task-form select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  flex: 1;
+  font-family: 'Poppins', sans-serif;
+}
+
+.add-task-form button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.add-task-form button:hover {
+  background: #574b90;
+}
+
+/* 📂 Section blocks */
+.tasks-section {
+  margin-bottom: 40px;
+}
+
+.tasks-section h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.tasks-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tasks-section li {
+  background: #ffffff;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tasks-section button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.tasks-section button:hover {
+  background: #574b90;
+}
+
+/* ✅ Completed task */
+.completed-task {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* ⏰ Overdue task */
+.overdue-task {
+  border: 2px solid #ff4d4f;
+  background: #ffecec;
+}
+
+.overdue-label {
+  color: #ff4d4f;
+  font-weight: bold;
+}
+
+/* 🟢 Priority tags */
+.priority-tag {
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-left: 8px;
+  text-transform: capitalize;
+}
+
+.priority-tag.high {
+  background-color: #ff4d4f;
+  color: white;
+}
+
+.priority-tag.medium {
+  background-color: #ffa726;
+  color: white;
+}
+
+.priority-tag.low {
+  background-color: #66bb6a;
+  color: white;
+}
+
+/* ✏️ Modal with backdrop (framer-motion compatible) */
+.modal-backdrop {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* ✅ Ensure it's above all content */
+}
+
+.modal {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+  transform-origin: center;
+  animation: zoomIn 0.2s ease-out;
+  z-index: 10000; /* ✅ Ensure modal is above the backdrop */
+  color: black;
+}
+
+.modal input,
+.modal select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Poppins', sans-serif;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.modal-actions button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  background-color: #6c63ff;
+  color: white;
+  cursor: pointer;
+}
+
+.modal-actions button:last-child {
+  background-color: #f44336;
+}
+
+.modal-actions button:hover {
+  opacity: 0.9;
+}
+
+/* 🔄 Animation */
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* 🔽 Dropdowns */
+select {
+  font-family: 'Poppins', sans-serif;
+}
+
+.overdue-task {
+  border-left: 6px solid red;
+  background-color: #ffe5e5;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+/* Optional: you can highlight the priority tag in red too */
+.overdue-task .priority-tag {
+  background-color: red;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+}

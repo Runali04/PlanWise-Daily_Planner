@@ -1,0 +1,148 @@
+.diary-container {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  transition: background 0.6s ease;
+}
+
+.diary-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.calendar-section {
+  margin-bottom: 25px;
+}
+
+.calendar-section label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.react-calendar {
+  width: 100%;
+  max-width: 100%;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+/* Mood styles */
+.mood-selector {
+  margin-bottom: 15px;
+}
+
+.mood-options {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.mood-options span {
+  font-size: 30px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.3s ease, filter 0.3s ease;
+  position: relative;
+}
+
+.mood-options span:hover {
+  transform: scale(1.3);
+  filter: brightness(1.1);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.mood-options .selected {
+  transform: scale(1.6);
+  filter: brightness(1.4);
+  animation: pulse 1s infinite alternate;
+  box-shadow: 0 0 10px rgba(0, 102, 255, 0.4);
+  border-radius: 50%;
+}
+
+/* Tooltip labels */
+.mood-options span::after {
+  content: attr(data-label);
+  position: absolute;
+  bottom: -25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #333;
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.mood-options span:hover::after {
+  opacity: 1;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  from {
+    transform: scale(1.5);
+  }
+  to {
+    transform: scale(1.6);
+  }
+}
+
+/* Mood-based background themes */
+.diary-container.happy {
+  background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+}
+
+.diary-container.neutral {
+  background: linear-gradient(135deg, #dfe6e9, #b2bec3);
+}
+
+.diary-container.sad {
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+}
+
+.diary-container.angry {
+  background: linear-gradient(135deg, #ff7675, #d63031);
+}
+
+.diary-container.loved {
+  background: linear-gradient(135deg, #fd79a8, #ffeaa7);
+}
+
+/* Diary text and save button */
+.diary-text {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  resize: vertical;
+  min-height: 160px;
+}
+
+.save-button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #3f51b5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+}
+
+.save-button:hover {
+  background-color: #303f9f;
+}
